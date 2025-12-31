@@ -1,0 +1,32 @@
+{
+  "health_endpoint": {
+    "url": "http://your-server:port/health",
+    "timeout": 15
+  },
+  "incident_api": {
+    "url": "http://localhost:9000/api/incidents",
+    "timeout": 15
+  },
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "your-email@gmail.com",
+    "sender_password": "your-app-password",
+    "recipients": [
+      "admin1@example.com",
+      "admin2@example.com"
+    ],
+    "alert_subject": "Health Monitor Alert - Services Down"
+  },
+  "logging": {
+    "log_file": "logs/health_monitor.log",
+    "max_log_size_mb": 10,
+    "backup_count": 5,
+    "log_level": "INFO"
+  },
+  "monitoring": {
+    "check_interval_seconds": 3600,
+    "retry_attempts": 3,
+    "retry_delay_seconds": 5
+  }
+}
